@@ -11,3 +11,10 @@ AWS project demonstrating:
 Architecture:
 
 EC2 → S3 → Lambda → DynamoDB
+
+## Learnings
+
+- IAM
+- EC2
+- Lambda
+- S3
